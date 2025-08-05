@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Via Francigena Cycling Trip</title>
+    
+    <!-- PWA Meta Tags -->
+    <meta name="description" content="Epic 13-town cycling adventure through Tuscany. September 12-18, 2025.">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Via Francigena">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- Icons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="icon-32x32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192x192.png">
+    <link rel="apple-touch-icon" href="icon-192x192.png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Install Banner -->
+    <div class="install-banner" id="installBanner">
+        📱 Install this app for offline access!
+        <button class="install-btn" id="installBtn">Install</button>
+        <button class="close-banner" id="closeBanner">×</button>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <h1>🚴‍♂️ Via Francigena Cycling Adventure</h1>
+            <p>13 Towns • 6 Cycling Days • September 12-18, 2025</p>
+        </div>
+
+        <div class="navigation">
+            <button class="nav-btn active" data-section="overview">Overview</button>
+            <button class="nav-btn" data-section="itinerary">13-Town Itinerary</button>
+            <button class="nav-btn" data-section="packing">Packing List</button>
+            <button class="nav-btn" data-section="tips">Tips & Info</button>
+        </div>
+
+        <div id="overview" class="content">
+            <div class="trip-overview">
+                <div class="overview-card">
+                    <h3>7</h3>
+                    <p>Days</p>
+                </div>
+                <div class="overview-card">
+                    <h3>13</h3>
+                    <p>Towns</p>
+                </div>
+                <div class="overview-card">
+                    <h3>~450km</h3>
+                    <p>Total Distance</p>
+                </div>
+                <div class="overview-card">
+                    <h3>4,250m</h3>
+                    <p>Total Elevation</p>
+                </div>
+                <div class="overview-card">
+                    <h3>Sep 12-18</h3>
+                    <p>2025</p>
+                </div>
+            </div>
+
+            <div class="route-info">
+                <h3>🚴‍♂️ Epic 13-Town Tuscany Adventure</h3>
+                <p>This is the ultimate Tuscan cycling experience - visiting 13 historic towns over 6 cycling days. From the iconic Leaning Tower of Pisa to medieval San Gimignano, from Brunello wine country to the wild Maremma coast.</p>
+                
+                <h4 style="margin-top: 20px; color: #2563eb;">🏛️ Your Epic Town Collection:</h4>
+                <div class="town-grid">
+                    <div class="town-card" style="border-left: 4px solid #e74c3c;">
+                        <strong>Day 1:</strong> Pisa → Lucca<br>
+                        <span class="town-desc">Leaning Tower • Medieval Walls</span>
+                    </div>
+                    <div class="town-card" style="border-left: 4px solid #27ae60;">
+                        <strong>Day 2:</strong> Lucca → Volterra → San Gimignano<br>
+                        <span class="town-desc">Etruscan City • Medieval Towers</span>
+                    </div>
+                    <div class="town-card" style="border-left: 4px solid #f39c12;">
+                        <strong>Day 3:</strong> + San Miniato → Siena<br>
+                        <span class="town-desc">Truffle Capital • Il Campo</span>
+                    </div>
+                    <div class="town-card" style="border-left: 4px solid #8e44ad;">
+                        <strong>Day 4:</strong> + Montalcino → Pienza<br>
+                        <span class="town-desc">Brunello Wine • UNESCO Valley</span>
+                    </div>
+                    <div class="town-card" style="border-left: 4px solid #16a085;">
+                        <strong>Day 5:</strong> + Radicofani → Pitigliano → Grosseto<br>
+                        <span class="town-desc">Fortress Views • Little Jerusalem • Coast</span>
+                    </div>
+                    <div class="town-card" style="border-left: 4px solid #3498db;">
+                        <strong>Day 6:</strong> + Suvereto → Livorno → Pisa<br>
+                        <span class="town-desc">Medieval Village • Port City • Return</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="itinerary" class="content hidden">
+            <div class="day-card">
+                <div class="day-header">
+                    <h3 class="day-title">Day 1: Arrival in Pisa & Cycle to Lucca</h3>
+                    <div class="day-stats">
+                        <span class="stat">📅 Friday, Sep 12</span>
+                        <span class="stat">📏 45 km</span>
+                        <span class="stat">⛰️ 200m gain</span>
+                        <span class="stat">🕐 3.5h</span>
+                    </div>
+                </div>
+                
+                <div class="route-info">
+                    <h4>🛤️ Route Description</h4>
+                    <p><strong>11:55 AM:</strong> Arrive in Pisa, collect bikes<br>
+                    <strong>1:00 PM:</strong> Start cycling on Puccini Path<br>
+                    <strong>Evening:</strong> Explore Lucca's medieval walls</p>
+                </div>
+
+                <div class="highlights">
+                    <h4>🎯 Route Highlights</h4>
+                    <p>Leaning Tower of Pisa, Puccini cycling path, Lucca's medieval walls, historic center</p>
+                </div>
+
+                <h5 style="color: #2563eb; margin: 20px 0 10px 0;">🏨 Accommodation in Lucca</h5>
+                <div class="accommodations">
+                    <div class="accommodation">
+                        <span class="price-tag">€75/night</span>
+                        <h5>B&B Al Battistero</h5>
+                        <p>Historic center within walls, family-run, bike storage</p>
+                    </div>
+                    <div class="accommodation">
+                        <span class="price-tag mid">€95/night</span>
+                        <h5>Hotel Universo</h5>
+                        <p>Central location, traditional hotel</p>
+                    </div>
+                </div>
+
+                <div class="food-recommendations">
+                    <h4>🍽️ Recommended Restaurants</h4>
+                    <p><strong>Trattoria da Giulio:</strong> Historic osteria, Tortelli lucchesi (€18-28)</p>
+                </div>
+
+                <div class="route-links">
+                    <button class="add-route" data-day="day1" data-type="gpx">+ Add GPX Route</button>
+                    <button class="add-route" data-day="day1" data-type="strava">+ Add Strava Route</button>
+                </div>
+            </div>
+
+            <div class="day-card">
+                <div class="day-header">
+                    <h3 class="day-title">Day 2: Epic Multi-Town Challenge</h3>
+                    <div class="day-stats">
+                        <span class="stat">📅 Saturday, Sep 13</span>
+                        <span class="stat">📏 95 km (or 65km)</span>
+                        <span class="stat">⛰️ 1,100m gain</span>
+                        <span class="stat">🕐 7.5h</span>
+                    </div>
+                </div>
+                
+                <div class="route-info">
+                    <h4>🛤️ Two Route Options</h4>
+                    <p><strong>Option A:</strong> Lucca → Volterra → San Gimignano (95km)<br>
+                    <strong>Option B:</strong> Train to Pontedera, cycle to San Gimignano (65km)<br>
+                    <strong>Towns visited:</strong> Lucca → Volterra → San Gimignano</p>
+                </div>
+
+                <div class="highlights">
+                    <h4>🎯 Route Highlights</h4>
+                    <p>Volterra Etruscan city, Le Balze gravel landscape, San Gimignano medieval towers</p>
+                </div>
+
+                <h5 style="color: #2563eb; margin: 20px 0 10px 0;">🏨 Accommodation in San Gimignano</h5>
+                <div class="accommodations">
+                    <div class="accommodation">
+                        <span class="price-tag mid">€120/night</span>
+                        <h5>Hotel Leon Bianco</h5>
+                        <p>Historic center, medieval building with tower views</p>
+                    </div>
+                    <div class="accommodation">
+                        <span class="price-tag">€80/night</span>
+                        <h5>Hotel Bel Soggiorno</h5>
+                        <p>Historic hotel in town center</p>
+                    </div>
+                </div>
+
+                <div class="route-links">
+                    <button class="add-route" data-day="day2" data-type="gpx">+ Add GPX Route</button>
+                    <button class="add-route" data-day="day2" data-type="strava">+ Add Strava Route</button>
+                </div>
+            </div>
+
+            <div class="day-card">
+                <div class="day-header">
+                    <h3 class="day-title">Day 3: Truffle Capital & Chianti Country</h3>
+                    <div class="day-stats">
+                        <span class="stat">📅 Sunday, Sep 14</span>
+                        <span class="stat">📏 85 km</span>
+                        <span class="stat">⛰️ 850m gain</span>
+                        <span class="stat">🕐 6h</span>
+                    </div>
+                </div>
+                
+                <div class="route-info">
+                    <h4>🛤️ Route Description</h4>
+                    <p>Journey through Chianti Classico on Strade Bianche. Pass through San Miniato (truffle capital) to Siena.</p>
+                    <p><strong>Towns visited:</strong> San Gimignano → San Miniato → Siena</p>
+                </div>
+
+                <div class="highlights">
+                    <h4>🎯 Route Highlights</h4>
+                    <p>Via Francigena route, San Miniato truffles, Chianti vineyards, Siena's Piazza del Campo</p>
+                </div>
+
+                <h5 style="color: #2563eb; margin: 20px 0 10px 0;">🏨 Accommodation in Siena</h5>
+                <div class="accommodations">
+                    <div class="accommodation">
+                        <span class="price-tag mid">€90/night</span>
+                        <h5>Hotel Villa Liberty</h5>
+                        <p>Near center, garden, traditional building</p>
+                    </div>
+                    <div class="accommodation">
+                        <span class="price-tag luxury">€180/night</span>
+                        <h5>Grand Hotel Continental</h5>
+                        <p>Luxury in heart of Siena with spa</p>
+                    </div>
+                </div>
+
+                <div class="food-recommendations">
+                    <h4>🍽️ Dining</h4>
+                    <p><strong>Il Convivio (San Miniato):</strong> Truffle specialties (€25-35)<br>
+                    <strong>Osteria La Sosta di Violante (Siena):</strong> Pici pasta (€20-30)</p>
+                </div>
+
+                <div class="route-links">
+                    <button class="add-route" data-day="day3" data-type="gpx">+ Add GPX Route</button>
+                    <button class="add-route" data-day="day3" data-type="strava">+ Add Strava Route</button>
+                </div>
+            </div>
+
+            <div class="day-card">
+                <div class="day-header">
+                    <h3 class="day-title">Day 4: Brunello Wine Country & UNESCO Valley</h3>
+                    <div class="day-stats">
+                        <span class="stat">📅 Monday, Sep 15</span>
+                        <span class="stat">📏 75 km</span>
+                        <span class="stat">⛰️ 900m gain</span>
+                        <span class="stat">🕐 5.5h</span>
+                    </div>
+                </div>
+                
+                <div class="route-info">
+                    <h4>🛤️ Route Description</h4>
+                    <p>Enter Brunello wine region through UNESCO Val d'Orcia landscapes to Pienza.</p>
+                    <p><strong>Towns visited:</strong> Siena → Montalcino → Pienza</p>
+                </div>
+
+                <div class="highlights">
+                    <h4>🎯 Route Highlights</h4>
+                    <p>Brunello tastings, Montalcino fortress, Sant'Antimo Abbey, Val d'Orcia UNESCO landscapes</p>
+                </div>
+
+                <h5 style="color: #2563eb; margin: 20px 0 10px 0;">🏨 Accommodation in Pienza</h5>
+                <div class="accommodations">
+                    <div class="accommodation">
+                        <span class="price-tag mid">€125/night</span>
+                        <h5>Hotel Corsignano</h5>
+                        <p>Historic center, Val d'Orcia views</p>
+                    </div>
+                    <div class="accommodation">
+                        <span class="price-tag luxury">€220/night</span>
+                        <h5>Borgo Scopeto Relais</h5>
+                        <p>Luxury wine estate with spa</p>
+                    </div>
+                </div>
+
+                <div class="route-links">
+                    <button class="add-route" data-day="day4" data-type="gpx">+ Add GPX Route</button>
+                    <button class="add-route" data-day="day4" data-type="strava">+ Add Strava Route</button>
+                </div>
+            </div>
+
+            <div class="day-card">
+                <div class="day-header">
+                    <h3 class="day-title">Day 5: Wild Maremma & Tuscan Coast</h3>
+                    <div class="day-stats">
+                        <span class="stat">📅 Tuesday, Sep 16</span>
+                        <span class="stat">📏 90 km</span>
+                        <span class="stat">⛰️ 600m gain</span>
+                        <span class="stat">🕐 6.5h</span>
+                    </div>
+                </div>
+                
+                <div class="route-info">
+                    <h4>🛤️ Route Description</h4>
+                    <p>Through southern Tuscany hilltop towns to wild Maremma coast.</p>
+                    <p><strong>Towns visited:</strong> Pienza → Radicofani → Pitigliano → Grosseto</p>
+                </div>
+
+                <div class="highlights">
+                    <h4>🎯 Route Highlights</h4>
+                    <p>Radicofani fortress, Pitigliano "Little Jerusalem", Maremma National Park</p>
+                </div>
+
+                <div class="tips">
+                    <h4>🌊 Swimming Opportunities</h4>
+                    <p>Saturnia thermal springs (+15km), Maremma coast beaches</p>
+                </div>
+
+                <div class="route-links">
+                    <button class="add-route" data-day="day5" data-type="gpx">+ Add GPX Route</button>
+                    <button class="add-route" data-day="day5" data-type="strava">+ Add Strava Route</button>
+                </div>
+            </div>
+
+            <div class="day-card">
+                <div class="day-header">
+                    <h3 class="day-title">Day 6: Coastal Finale & Return to Pisa</h3>
+                    <div class="day-stats">
+                        <span class="stat">📅 Wednesday, Sep 17</span>
+                        <span class="stat">📏 65 km + train</span>
+                        <span class="stat">⛰️ 300m gain</span>
+                        <span class="stat">🕐 4.5h cycling</span>
+                    </div>
+                </div>
+                
+                <div class="route-info">
+                    <h4>🛤️ Route Description</h4>
+                    <p>Complete journey along Tuscan coast, then train to Pisa.</p>
+                    <p><strong>Towns visited:</strong> Grosseto → Suvereto → Livorno → Pisa</p>
+                </div>
+
+                <div class="highlights">
+                    <h4>🎯 Route Highlights</h4>
+                    <p>Suvereto medieval village, coastal views, Livorno port, Leaning Tower finale</p>
+                </div>
+
+                <div class="tips">
+                    <h4>🚲 Bike Return</h4>
+                    <p>Return bikes in Pisa. Most rental companies offer pickup service.</p>
+                </div>
+
+                <div class="route-links">
+                    <button class="add-route" data-day="day6" data-type="gpx">+ Add GPX Route</button>
+                    <button class="add-route" data-day="day6" data-type="strava">+ Add Strava Route</button>
+                </div>
+            </div>
+
+            <div class="day-card">
+                <div class="day-header">
+                    <h3 class="day-title">Day 7: Departure</h3>
+                    <div class="day-stats">
+                        <span class="stat">📅 Thursday, Sep 18</span>
+                        <span class="stat">✈️ Departure</span>
+                    </div>
+                </div>
+                
+                <div class="route-info">
+                    <h4>🛫 Departure Day</h4>
+                    <p>Final morning in Pisa. Last photos at Leaning Tower and reflection on your epic 13-town adventure.</p>
+                </div>
+
+                <div class="highlights">
+                    <h4>🎯 Towns Conquered</h4>
+                    <p><strong>Epic 13-Town Journey:</strong> Pisa → Lucca → Volterra → San Gimignano → San Miniato → Siena → Montalcino → Pienza → Radicofani → Pitigliano → Grosseto → Suvereto → Livorno → Pisa</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="packing" class="content hidden">
+            <div class="day-card">
+                <h3 class="day-title">🎒 Essential Packing List</h3>
+                
+                <div class="route-info">
+                    <h4>🚴‍♂️ Cycling Gear</h4>
+                    <ul style="line-height: 1.8; margin-top: 10px;">
+                        <li>Helmet (mandatory)</li>
+                        <li>Cycling shorts (padded) - 2-3 pairs</li>
+                        <li>Cycling jerseys - 3-4 pieces</li>
+                        <li>Light rain jacket</li>
+                        <li>Cycling gloves</li>
+                        <li>Sunglasses</li>
+                        <li>Water bottles (2-3)</li>
+                        <li>Basic repair kit & pump</li>
+                    </ul>
+                </div>
+
+                <div class="highlights">
+                    <h4>👕 Clothing</h4>
+                    <ul style="line-height: 1.8; margin-top: 10px;">
+                        <li>Comfortable walking shoes</li>
+                        <li>Casual clothes for evenings</li>
+                        <li>Light sweater (September evenings)</li>
+                        <li>Swimwear</li>
+                        <li>Underwear & socks</li>
+                        <li>Hat/cap for sun protection</li>
+                    </ul>
+                </div>
+
+                <div class="tips">
+                    <h4>📱 Tech & Documents</h4>
+                    <ul style="line-height: 1.8; margin-top: 10px;">
+                        <li>Phone with offline maps</li>
+                        <li>Portable battery pack</li>
+                        <li>Camera</li>
+                        <li>Passport/ID</li>
+                        <li>Travel insurance documents</li>
+                        <li>Bike rental confirmation</li>
+                        <li>Hotel confirmations</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div id="tips" class="content hidden">
+            <div class="day-card">
+                <h3 class="day-title">💡 Essential Tips & Information</h3>
+                
+                <div class="route-info">
+                    <h4>🚴‍♂️ Cycling Tips</h4>
+                    <ul style="line-height: 1.8; margin-top: 10px;">
+                        <li>Start early to avoid afternoon heat</li>
+                        <li>Carry plenty of water - refill at fountains</li>
+                        <li>Gravel tires recommended (32-35mm minimum)</li>
+                        <li>Download offline maps as backup</li>
+                        <li>Learn basic Italian cycling terms</li>
+                        <li>Respect traffic rules</li>
+                    </ul>
+                </div>
+
+                <div class="highlights">
+                    <h4>🏨 Accommodation Tips</h4>
+                    <ul style="line-height: 1.8; margin-top: 10px;">
+                        <li>Book well in advance for September</li>
+                        <li>Many hotels offer secure bike storage</li>
+                        <li>Agriturismos often provide dinner</li>
+                        <li>Check breakfast times - usually 7:30-9:30 AM</li>
+                        <li>Ask about laundry services</li>
+                    </ul>
+                </div>
+
+                <div class="tips">
+                    <h4>🍽️ Food & Dining</h4>
+                    <ul style="line-height: 1.8; margin-top: 10px;">
+                        <li>Lunch: 12:30-2:30 PM (many places close after)</li>
+                        <li>Dinner: Usually starts 7:30-8:00 PM</li>
+                        <li>Try local specialties in each region</li>
+                        <li>Carry energy snacks for long rides</li>
+                        <li>Tap water is safe to drink</li>
+                        <li>Tipping: Round up or 10% for good service</li>
+                    </ul>
+                </div>
+
+                <div class="food-recommendations">
+                    <h4>📱 Useful Apps</h4>
+                    <ul style="line-height: 1.8; margin-top: 10px;">
+                        <li><strong>Komoot:</strong> Best for gravel route planning</li>
+                        <li><strong>Google Translate:</strong> Essential for communication</li>
+                        <li><strong>Vivino:</strong> Wine recommendations & prices</li>
+                        <li><strong>WeatherPro:</strong> Detailed weather forecasts</li>
+                    </ul>
+                </div>
+
+                <div class="route-info">
+                    <h4>🚨 Emergency Information</h4>
+                    <ul style="line-height: 1.8; margin-top: 10px;">
+                        <li>Emergency number: 112 (EU standard)</li>
+                        <li>Police: 113</li>
+                        <li>Medical emergency: 118</li>
+                        <li>Fire brigade: 115</li>
+                        <li>Keep hotel contact info handy</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
