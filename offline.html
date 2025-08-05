@@ -87,4 +87,99 @@
             color: white;
             border: none;
             padding: 12px 24px;
-            border-radius:
+            border-radius: 25px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .retry-btn:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+        }
+
+        .cycling-animation {
+            font-size: 2rem;
+            animation: cycle 2s ease-in-out infinite;
+        }
+
+        @keyframes cycle {
+            0%, 100% { transform: translateX(0); }
+            50% { transform: translateX(10px); }
+        }
+
+        @media (max-width: 480px) {
+            .offline-container {
+                padding: 30px 20px;
+                margin: 10px;
+            }
+
+            .offline-title {
+                font-size: 1.5rem;
+            }
+
+            .offline-message {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="offline-container">
+        <div class="offline-icon">📶❌</div>
+        <h1 class="offline-title">You're Offline</h1>
+        <p class="offline-message">
+            No internet connection detected. Don't worry - your Via Francigena cycling adventure continues offline!
+        </p>
+
+        <div class="offline-features">
+            <h3>Available Offline:</h3>
+            <ul>
+                <li>Complete 13-town itinerary</li>
+                <li>All accommodation details</li>
+                <li>Restaurant recommendations</li>
+                <li>Packing checklist</li>
+                <li>Cycling tips & emergency info</li>
+                <li>Your saved routes</li>
+            </ul>
+        </div>
+
+        <div class="cycling-animation">🚴‍♂️</div>
+        
+        <p style="margin: 20px 0; color: #666; font-size: 0.9rem;">
+            Your trip data is safely stored on your device. When you're back online, everything will sync automatically.
+        </p>
+
+        <button class="retry-btn" onclick="window.location.reload()">
+            Try Again
+        </button>
+        
+        <div style="margin-top: 20px;">
+            <a href="./" style="color: #2563eb; text-decoration: none; font-weight: 600;">
+                ← Back to Trip Planner
+            </a>
+        </div>
+    </div>
+
+    <script>
+        // Auto-retry when connection is restored
+        window.addEventListener('online', function() {
+            console.log('Connection restored');
+            setTimeout(() => {
+                window.location.href = './';
+            }, 1000);
+        });
+
+        // Show connection status
+        function updateConnectionStatus() {
+            if (navigator.onLine) {
+                window.location.href = './';
+            }
+        }
+
+        // Check connection status periodically
+        setInterval(updateConnectionStatus, 5000);
+    </script>
+</body>
+</html>
